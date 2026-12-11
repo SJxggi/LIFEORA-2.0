@@ -107,11 +107,7 @@ class _HomeShellState extends State<HomeShell> {
   Widget build(BuildContext context) {
     final pages = [
       DashboardScreen(onOpenTemplates: () => setState(() => selectedIndex = 2)),
-      const SimplePage(
-        icon: Icons.calendar_month_rounded,
-        title: 'Planner',
-        subtitle: 'Your schedule and plans will live here.',
-      ),
+      const PlannerScreen(),
       const TemplateStudioScreen(),
       const SimplePage(
         icon: Icons.menu_book_rounded,
